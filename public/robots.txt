@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://honorable-ruddy-beaver-w86vll.teleporthq.app/sitemap.xml
